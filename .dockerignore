@@ -1,0 +1,22 @@
+# Binaries
+zamski-vibe-guard
+*.exe
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (not needed in image)
+*.md
+!README.md
+
+# CI/CD
+.github

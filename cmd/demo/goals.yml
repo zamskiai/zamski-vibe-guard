@@ -1,0 +1,11 @@
+goals:
+  - id: checkout_latency_p95
+    title: "Checkout response time ≤ 1s"
+    unit: "ms"
+    target:
+      op: "<="
+      value: 1000
+    aggregation: "p95"
+    sources:
+      - name: "k6_checkout"
+        metric: "http_req_duration_p95"
